@@ -1,0 +1,83 @@
+id,name,type,scope,contact,description,provenance,created_at,priority
+h_988_us,988 Suicide & Crisis Lifeline (US),hotline,US,988,"24/7 national suicide & crisis lifeline (call, text, chat). Source: 988 Lifeline.",authoritative,2025-11-16T18:24:56.518319Z,10
+h_crisis_text_line,Crisis Text Line (US),hotline,US,Text HOME to 741741,24/7 text support for crises. Source: Crisis Text Line directory.,authoritative,2025-11-16T18:24:56.518325Z,10
+h_samhsa_find,SAMHSA FindTreatment / National Treatment Locator (US),directory,US,https://findtreatment.gov,Searchable directory for mental health & substance use treatment. Source: SAMHSA.,authoritative,2025-11-16T18:24:56.518327Z,5
+h_who_global,WHO Mental Health Resources,organization,global,https://www.who.int/health-topics/mental-health,WHO mental health information and initiatives. Source: WHO.,authoritative,2025-11-16T18:24:56.518329Z,5
+h_uk_samaritans,Samaritans (UK),hotline,UK,116 123,UK & ROI 24/7 emotional support.,authoritative,2025-11-16T18:24:56.518331Z,10
+h_aus_lifeline,Lifeline Australia,hotline,Australia,13 11 14,24/7 crisis support.,authoritative,2025-11-16T18:24:56.518332Z,10
+h_india_helpline,India - Kiran / mental health helplines,hotline,India,14416 / 08046110007,India mental health helpline examples; verify locally.,authoritative,2025-11-16T18:24:56.518334Z,10
+clinic_1,US Community Mental Health Clinic #1,clinic,US,555-1001,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518337Z,5
+clinic_2,US Community Mental Health Clinic #2,clinic,US,555-1002,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518339Z,5
+clinic_3,US Community Mental Health Clinic #3,clinic,US,555-1003,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518341Z,5
+clinic_4,US Community Mental Health Clinic #4,clinic,US,555-1004,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518343Z,5
+clinic_5,US Community Mental Health Clinic #5,clinic,US,555-1005,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518344Z,5
+clinic_6,US Community Mental Health Clinic #6,clinic,US,555-1006,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518346Z,5
+clinic_7,US Community Mental Health Clinic #7,clinic,US,555-1007,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518347Z,5
+clinic_8,US Community Mental Health Clinic #8,clinic,US,555-1008,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518349Z,5
+clinic_9,US Community Mental Health Clinic #9,clinic,US,555-1009,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518350Z,5
+clinic_10,US Community Mental Health Clinic #10,clinic,US,555-1010,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518351Z,5
+clinic_11,US Community Mental Health Clinic #11,clinic,US,555-1011,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518353Z,5
+clinic_12,US Community Mental Health Clinic #12,clinic,US,555-1012,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518354Z,5
+clinic_13,US Community Mental Health Clinic #13,clinic,US,555-1013,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518356Z,5
+clinic_14,US Community Mental Health Clinic #14,clinic,US,555-1014,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518357Z,5
+clinic_15,US Community Mental Health Clinic #15,clinic,US,555-1015,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518359Z,5
+clinic_16,US Community Mental Health Clinic #16,clinic,US,555-1016,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518360Z,5
+clinic_17,US Community Mental Health Clinic #17,clinic,US,555-1017,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518362Z,5
+clinic_18,US Community Mental Health Clinic #18,clinic,US,555-1018,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518363Z,5
+clinic_19,US Community Mental Health Clinic #19,clinic,US,555-1019,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518364Z,5
+clinic_20,US Community Mental Health Clinic #20,clinic,US,555-1020,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518366Z,5
+clinic_1,UK Community Mental Health Clinic #1,clinic,UK,555-1001,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518367Z,5
+clinic_2,UK Community Mental Health Clinic #2,clinic,UK,555-1002,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518369Z,5
+clinic_3,UK Community Mental Health Clinic #3,clinic,UK,555-1003,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518370Z,5
+clinic_4,UK Community Mental Health Clinic #4,clinic,UK,555-1004,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518372Z,5
+clinic_5,UK Community Mental Health Clinic #5,clinic,UK,555-1005,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518373Z,5
+clinic_6,UK Community Mental Health Clinic #6,clinic,UK,555-1006,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518374Z,5
+clinic_7,UK Community Mental Health Clinic #7,clinic,UK,555-1007,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518376Z,5
+clinic_8,UK Community Mental Health Clinic #8,clinic,UK,555-1008,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518377Z,5
+clinic_9,UK Community Mental Health Clinic #9,clinic,UK,555-1009,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518379Z,5
+clinic_10,UK Community Mental Health Clinic #10,clinic,UK,555-1010,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518380Z,5
+clinic_1,India Community Mental Health Clinic #1,clinic,India,555-1001,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518381Z,5
+clinic_2,India Community Mental Health Clinic #2,clinic,India,555-1002,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518383Z,5
+clinic_3,India Community Mental Health Clinic #3,clinic,India,555-1003,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518384Z,5
+clinic_4,India Community Mental Health Clinic #4,clinic,India,555-1004,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518386Z,5
+clinic_5,India Community Mental Health Clinic #5,clinic,India,555-1005,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518387Z,5
+clinic_6,India Community Mental Health Clinic #6,clinic,India,555-1006,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518388Z,5
+clinic_7,India Community Mental Health Clinic #7,clinic,India,555-1007,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518390Z,5
+clinic_8,India Community Mental Health Clinic #8,clinic,India,555-1008,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518391Z,5
+clinic_9,India Community Mental Health Clinic #9,clinic,India,555-1009,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518392Z,5
+clinic_10,India Community Mental Health Clinic #10,clinic,India,555-1010,Low-cost community clinic offering counseling and group therapy. Hours vary; call to confirm.,synthetic,2025-11-16T18:24:56.518394Z,5
+group_1,Peer Support Group - Anxiety #1,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518395Z,5
+group_2,Peer Support Group - Depression #2,group,India,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518397Z,5
+group_3,Peer Support Group - Depression #3,group,UK,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518398Z,5
+group_4,Peer Support Group - Anxiety #4,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518399Z,5
+group_5,Peer Support Group - Anxiety #5,group,Australia,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518401Z,5
+group_6,Peer Support Group - Anxiety #6,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518402Z,5
+group_7,Peer Support Group - Depression #7,group,UK,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518404Z,5
+group_8,Peer Support Group - Depression #8,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518405Z,5
+group_9,Peer Support Group - Depression #9,group,Australia,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518406Z,5
+group_10,Peer Support Group - Stress #10,group,Australia,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518408Z,5
+group_11,Peer Support Group - Depression #11,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518409Z,5
+group_12,Peer Support Group - Stress #12,group,Australia,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518410Z,5
+group_13,Peer Support Group - Depression #13,group,India,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518412Z,5
+group_14,Peer Support Group - Stress #14,group,UK,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518413Z,5
+group_15,Peer Support Group - Anxiety #15,group,US,community@support.example.org,Weekly peer-run meeting (in-person and virtual).,synthetic,2025-11-16T18:24:56.518415Z,5
+online_1,Online Self-Help Course #1,online,global,https://example.org/course/1,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518416Z,5
+online_2,Online Self-Help Course #2,online,global,https://example.org/course/2,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518417Z,5
+online_3,Online Self-Help Course #3,online,global,https://example.org/course/3,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518419Z,5
+online_4,Online Self-Help Course #4,online,global,https://example.org/course/4,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518420Z,5
+online_5,Online Self-Help Course #5,online,global,https://example.org/course/5,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518422Z,5
+online_6,Online Self-Help Course #6,online,global,https://example.org/course/6,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518423Z,5
+online_7,Online Self-Help Course #7,online,global,https://example.org/course/7,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518424Z,5
+online_8,Online Self-Help Course #8,online,global,https://example.org/course/8,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518426Z,5
+online_9,Online Self-Help Course #9,online,global,https://example.org/course/9,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518427Z,5
+online_10,Online Self-Help Course #10,online,global,https://example.org/course/10,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518429Z,5
+online_11,Online Self-Help Course #11,online,global,https://example.org/course/11,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518430Z,5
+online_12,Online Self-Help Course #12,online,global,https://example.org/course/12,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518431Z,5
+online_13,Online Self-Help Course #13,online,global,https://example.org/course/13,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518433Z,5
+online_14,Online Self-Help Course #14,online,global,https://example.org/course/14,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518434Z,5
+online_15,Online Self-Help Course #15,online,global,https://example.org/course/15,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518436Z,5
+online_16,Online Self-Help Course #16,online,global,https://example.org/course/16,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518437Z,5
+online_17,Online Self-Help Course #17,online,global,https://example.org/course/17,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518439Z,5
+online_18,Online Self-Help Course #18,online,global,https://example.org/course/18,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518440Z,5
+online_19,Online Self-Help Course #19,online,global,https://example.org/course/19,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518442Z,5
+online_20,Online Self-Help Course #20,online,global,https://example.org/course/20,"Structured self-guided exercises (CBT-style), free/paid options.",synthetic,2025-11-16T18:24:56.518443Z,5
